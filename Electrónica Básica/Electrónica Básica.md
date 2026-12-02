@@ -64,3 +64,22 @@
 | Nombre | Función | Tipo | Terminales | Código | Valor de ganancia | Imagen | 
 | --- | --- | --- | --- | --- | --- | --- |
 | Transistor | La función principal de un transistor es controlar el flujo de corriente eléctrica en un circuito, permitiendo que una señal pequeña regule otra mayor.| No penetra (NPN) | Emisor Base Conector (EBC) | CBC 548 C | 378 | <img width="419" height="477" alt="image" src="https://github.com/user-attachments/assets/c870accc-ac99-4f42-868f-ebac1a33f068" /> |
+
+## Relés:
+**- Nombre del componente:** Relé
+
+**- Función:** Abrir o cerrar un circuito eléctrico de mayor potencia mediante una señal eléctrica pequeña. Funciona como un interruptor automático controlado a distancia o por otro circuito.
+
+**- Aplicación a modo de ejemplo:** Automatización industrial y cuadros eléctricos: Conecta PLCs, sensores o relés temporizados con motores, bombas, cintas transportadoras, válvulas y sistemas de climatización (HVAC).
+
+**- Problema:** El problema planteado por el profesor fue hacer un circuito en tinkercad para según la luz que recibiese un led el motor pudiese girar hacia un lado o hacia el contrario. 
+
+**- Explicación del circuito:** En primer lugar usaremos cuatro pilas doble **AA** con un voltaje de **1.5V**, a continuación conectaremos un cable del polo positivo de las pilas al positivo del led y el negativo del led al negativo de la batería. Seguidamente usaremos una **resistencia de 10.000 Ω** que la encontraremos conectada al led y el extremo contrario lo conectaremos al **transistor** en su patilla de emisor y a una de las patillas de otra **resistencia de 1.000 Ω**, también conectaremos la patilla base del transistor a una de las patillas de la resistencia de 1.000 Ω. A continuación conectaremos la patilla colector al ánodo de un diodo.
+
+
+**- Imagen:**
+<img width="1366" height="544" alt="Stunning Curcan-Sango" src="https://github.com/user-attachments/assets/f0d847c5-4e8e-407b-a15d-32681ca1a3b0" />
+
+
+
+
