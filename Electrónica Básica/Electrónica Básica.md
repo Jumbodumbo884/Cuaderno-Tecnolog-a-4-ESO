@@ -21,19 +21,21 @@
 **Valores entre los que debe estar la resistencia para que sea válida:** (950-**1000**-1050)
 
 # LDR y Potenciómetro:
-| Nombre | Función | Valor con luz ambiental | Valor sin nada de luz| Imagen |
-| --------- | --------- | --------- | --------- | --------- |
-| LDR   | Un LDR (Light Dependent Resistor o fotorresistencia) es un componente electrónico cuya resistencia eléctrica cambia en función de la cantidad de luz que incide sobre su superficie. | 830Ω | 3.450Ω | <img width="148" height="147" alt="image" src="https://github.com/user-attachments/assets/663525cc-2976-453e-a263-077f51983602" />
+| Nombre | Función | Valor con luz ambiental | Valor sin nada de luz| Imagen | Licencia |
+| --------- | --------- | --------- | --------- | --------- | --- |
+| LDR   | Un LDR (Light Dependent Resistor o fotorresistencia) es un componente electrónico cuya resistencia eléctrica cambia en función de la cantidad de luz que incide sobre su superficie. | 830Ω | 3.450Ω |<img width="960" height="640" alt="image" src="https://github.com/user-attachments/assets/82db8fa4-5310-4533-99db-05ce331c59ce" />
+|Creative Commons Attribution-Share Alike 4.0|
 
 | Nombre | Función | Valor total | Valor lado izquierdo| Valor lado derecho | Imagen |
 | --------- | --------- | --------- | --------- | --------- | --------- |
 | Potenciómetro   | Variar y controlar la resistencia eléctrica en un circuito, lo que a su vez permite regular el voltaje (como un divisor de tensión) o la intensidad de la corriente.   | 435.000 | 240.000 | 103.000 | <img width="315" height="188" alt="image" src="https://github.com/user-attachments/assets/ee46f562-0516-4298-a462-d39450ab4c53" />
 
 # Circuito con condensador:
-| Nombre | Función del condensador | Tiempos | Media de tiempos |Imagen del circuito| Imagen del condensador|
-| --- | --- | --- | --- | ---| --- |
-| Condensador | Varía según el ámbito en el que se utilice, siendo los dos principales la electrónica y la refrigeración/climatización.| 7.12''-7.13''-7.08''-7.58''-7.34''-7.46'' | 7.29''| <img width="181" height="132" alt="image" src="https://github.com/user-attachments/assets/617f141c-e334-4802-9a09-03b5857f12bf" />| <img width="120" height="120" alt="image" src="https://github.com/user-attachments/assets/7448a04b-60b1-431a-8fe1-03fd34bcdd38" />|
+| Nombre | Función del condensador | Tiempos | Media de tiempos |Imagen del circuito| Imagen del condensador| Licencia |
+| --- | --- | --- | --- | ---| --- | --- |
+| Condensador | Varía según el ámbito en el que se utilice, siendo los dos principales la electrónica y la refrigeración/climatización.| 7.12''-7.13''-7.08''-7.58''-7.34''-7.46'' | 7.29''| <img width="181" height="132" alt="image" src="https://github.com/user-attachments/assets/617f141c-e334-4802-9a09-03b5857f12bf" />|<img width="960" height="960" alt="image" src="https://github.com/user-attachments/assets/32a00553-1495-424a-a9be-317d0c944183" />|Creative Commons Attribution-Share Alike 4.0|
 
+**Vídeo para ver la práctica relacionada con los condensadores:**
 [![](https://img.youtube.com/vi/MYl8VByhM8A/0.jpg)](https://www.youtube.com/watch?v=MYl8VByhM8A)
 
 # Práctica con un diodo LED (verde):
@@ -58,12 +60,19 @@
 **- Voltaje del LED:** 2,4V.
 
 **- Imagen:**  
-<img width="247" height="247" alt="image" src="https://github.com/user-attachments/assets/19d11b17-4bdf-4388-8b91-e858e1498231" />
+<img width="360" height="400" alt="image" src="https://github.com/user-attachments/assets/ee1d8540-acaf-4fb7-ad21-b1e80e8259bf" />
+
+
+**- Licencia:** Creative Commons Attribution-Share Alike 4.0
 
 # Transistores: 
-| Nombre | Función | Tipo | Terminales | Código | Valor de ganancia | Imagen | 
-| --- | --- | --- | --- | --- | --- | --- |
-| Transistor | La función principal de un transistor es controlar el flujo de corriente eléctrica en un circuito, permitiendo que una señal pequeña regule otra mayor.| No penetra (NPN) | Emisor Base Conector (EBC) | CBC 548 C | 378 | <img width="419" height="477" alt="image" src="https://github.com/user-attachments/assets/c870accc-ac99-4f42-868f-ebac1a33f068" /> |
+| Nombre | Función | Tipo | Terminales | Código | Valor de ganancia | Imagen | Licencia |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Transistor | La función principal de un transistor es controlar el flujo de corriente eléctrica en un circuito, permitiendo que una señal pequeña regule otra mayor.| No penetra (NPN) | Emisor Base Conector (EBC) | CBC 548 C | 378 | <img width="960" height="1440" alt="image" src="https://github.com/user-attachments/assets/ab4a79cd-7443-4a19-b8c7-98fcfbcad066" />|Creative Commons Zero, Public Domain Dedication|
+
+**- Transistores NPN:** Tipo de transistor de unión bipolar (BJT) formado por una capa fina de material semiconductor tipo P entre dos capas de material tipo N. Sirve principalmente para amplificar señales o actuar como interruptor electrónico controlando una corriente mayor entre colector y emisor a partir de una corriente pequeña en la base.
+
+**- Transistores PNP** Tipo de transistor de unión bipolar (BJT) de tres patas (emisor, base y colector) formado por una capa tipo N entre dos capas tipo P, que funciona como interruptor o amplificador con polaridad inversa respecto a un NPN.
 
 ## Relés:
 **- Nombre del componente:** Relé
