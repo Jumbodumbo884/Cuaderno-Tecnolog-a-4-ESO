@@ -72,7 +72,7 @@
 
 **- Transistores NPN:** Tipo de transistor de unión bipolar (BJT) formado por una capa fina de material semiconductor tipo P entre dos capas de material tipo N. Sirve principalmente para amplificar señales o actuar como interruptor electrónico controlando una corriente mayor entre colector y emisor a partir de una corriente pequeña en la base.
 
-**- Transistores PNP** Tipo de transistor de unión bipolar (BJT) de tres patas (emisor, base y colector) formado por una capa tipo N entre dos capas tipo P, que funciona como interruptor o amplificador con polaridad inversa respecto a un NPN.
+**- Transistores PNP:** Tipo de transistor de unión bipolar (BJT) de tres patas (emisor, base y colector) formado por una capa tipo N entre dos capas tipo P, que funciona como interruptor o amplificador con polaridad inversa respecto a un NPN.
 
 ## Relés:
 **- Nombre del componente:** Relé
