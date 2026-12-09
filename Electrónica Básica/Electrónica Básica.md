@@ -80,6 +80,7 @@
 **- Imagen:**
 <img width="1366" height="544" alt="Stunning Curcan-Sango" src="https://github.com/user-attachments/assets/f0d847c5-4e8e-407b-a15d-32681ca1a3b0" />
 
+**Licencia:** Dominio público
 
 **- Imagen relé:**
 <p align="center">
