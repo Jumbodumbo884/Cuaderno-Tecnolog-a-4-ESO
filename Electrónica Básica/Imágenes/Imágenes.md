@@ -21,8 +21,19 @@ EJEMPLO DE ELECTRÓNICA BÁSICA:
 | <img width="115" height="188" alt="image" src="https://github.com/user-attachments/assets/a0fc2363-4970-4953-8701-bf0536e33068" />| <img width="147" height="147" alt="image" src="https://github.com/user-attachments/assets/f6ce0633-0cc9-4b42-954f-aaf53913db31" />|
 |<img width="147" height="147" alt="image" src="https://github.com/user-attachments/assets/5c78b1db-e451-4da3-aadd-38c8291949d7" />|<img width="119" height="177" alt="image" src="https://github.com/user-attachments/assets/e4150ecf-f560-42e9-b4ac-51bd6a1bfade" />|
 
-<img width="1166" height="444" alt="image" src="https://github.com/user-attachments/assets/0d1b021f-6c0f-4b86-9b8b-59548c7fec6d" />
+<img width="366" height="444" alt="image" src="https://github.com/user-attachments/assets/0d1b021f-6c0f-4b86-9b8b-59548c7fec6d" />
+
+
+
+
+
+
 <img width="181" height="132" alt="image" src="https://github.com/user-attachments/assets/4e4f0e9a-a0ea-4b0e-8396-0e9b82befd2f" />
+<img width="260" height="240" alt="image" src="https://github.com/user-attachments/assets/f2f3d9d3-1d5e-4dbd-b43b-bf7af84fb05d" />
+<img width="260" height="260" alt="image" src="https://github.com/user-attachments/assets/125ab5cf-96ff-4f1a-a597-7f48dc9e1654" />
+<img width="260" height="400" alt="image" src="https://github.com/user-attachments/assets/2647addb-d1b1-421a-ade3-32050b9c8006" />
+<img width="260" height="440" alt="image" src="https://github.com/user-attachments/assets/9ced75dc-86f5-4293-9ea3-9dfd5634e7bd" />
+<img width="260" height="260" alt="image" src="https://github.com/user-attachments/assets/da6eec9c-5afa-4748-a1db-866e17fad7fc" />
 
 
 
