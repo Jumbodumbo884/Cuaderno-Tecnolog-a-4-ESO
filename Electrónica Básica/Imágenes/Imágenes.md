@@ -7,13 +7,13 @@ EJEMPLO DE ELECTRÓNICA BÁSICA:
 
 | Símbolo eléctrico | Imágen|
 | --- | --- |
-| <img width="155" height="156" alt="image" src="https://github.com/user-attachments/assets/8f191818-2b70-4646-b467-2951fc659fde" /> | <img width="136" height="116" alt="image" src="https://github.com/user-attachments/assets/be1fd7aa-6916-4824-8643-ffea30fa1729" /> |
+| <img width="260" height="233" alt="image" src="https://github.com/user-attachments/assets/0e9d1a8c-3838-41c2-92ed-47e57cee7a64" />| <img width="136" height="116" alt="image" src="https://github.com/user-attachments/assets/be1fd7aa-6916-4824-8643-ffea30fa1729" /> |
 | <img width="170" height="170" alt="image" src="https://github.com/user-attachments/assets/a9e067ff-9b5a-4851-9487-7073e6b9cb08" />| <img width="168" height="148" alt="image" src="https://github.com/user-attachments/assets/5585ce75-a5fc-4a96-979c-d7afebc130a2" />|
-| <img width="154" height="154" alt="image" src="https://github.com/user-attachments/assets/b59c1ea0-6e88-4dac-a66a-6e5d7199c806" />|<img width="154" height="154" alt="image" src="https://github.com/user-attachments/assets/2d7ddaf8-173a-4efa-8092-340cda66b271" />|
+| <img width="260" height="196" alt="image" src="https://github.com/user-attachments/assets/dcd0a1b0-efe0-436d-9277-e1e99b7b90de" />|<img width="154" height="154" alt="image" src="https://github.com/user-attachments/assets/2d7ddaf8-173a-4efa-8092-340cda66b271" />|
 |<img width="160" height="180" alt="image" src="https://github.com/user-attachments/assets/76176fb3-8edc-41c0-9351-9c53666ba9f9" />|<img width="170" height="136" alt="image" src="https://github.com/user-attachments/assets/e0da05ca-714f-4fa1-a060-c4731e943a7e" />|
-|<img width="131" height="176" alt="image" src="https://github.com/user-attachments/assets/4789cd8d-d485-4744-8188-533b968bf72a" />|<img width="180" height="130" alt="image" src="https://github.com/user-attachments/assets/9d8ef40b-3b70-42a8-ba10-af9934444008" />|
-|<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/8492f5a7-09d9-4908-9539-a5c6e432ea71" />|<img width="138" height="114" alt="image" src="https://github.com/user-attachments/assets/bc9a7a25-bd2c-4d54-b085-1959a2cf1ef7" />|
-|<img width="138" height="188" alt="image" src="https://github.com/user-attachments/assets/3eb344a9-89f2-48e6-8e11-2b1ed6e94145" />|<img width="191" height="180" alt="image" src="https://github.com/user-attachments/assets/9cfe1f00-78f1-4894-bd83-26e81e7194d4" />
+|<img width="125" height="88" alt="image" src="https://github.com/user-attachments/assets/f0679620-2f86-4517-847f-41c2849442e2" />|<img width="160" height="70" alt="image" src="https://github.com/user-attachments/assets/3a01bf8a-bf13-4e1b-9a83-48fa9abc2e6e" />|
+|<img width="160" height="160" alt="image" src="https://github.com/user-attachments/assets/d71ca885-779d-46f9-9f3d-ad0d5f49371d" />|<img width="160" height="160" alt="image" src="https://github.com/user-attachments/assets/70b74e51-bcf1-4db9-bbfd-c53472fc2022" />|
+|<img width="160" height="235" alt="image" src="https://github.com/user-attachments/assets/46e151bc-2d4f-4648-a4d9-fc3f4b8e98b5" />|<img width="160" height="160" alt="image" src="https://github.com/user-attachments/assets/a8e60db3-f8d8-4094-9eba-c8692db4b41d" />|
 
 | Imágenes | Imágenes |
 | --- | --- |
