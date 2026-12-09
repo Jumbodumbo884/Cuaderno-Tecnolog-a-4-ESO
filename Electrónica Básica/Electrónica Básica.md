@@ -35,6 +35,7 @@
 | Condensador | Varía según el ámbito en el que se utilice, siendo los dos principales la electrónica y la refrigeración/climatización.| 7.12''-7.13''-7.08''-7.58''-7.34''-7.46'' | 7.29''| <img width="181" height="132" alt="image" src="https://github.com/user-attachments/assets/617f141c-e334-4802-9a09-03b5857f12bf" />|<img width="960" height="960" alt="image" src="https://github.com/user-attachments/assets/32a00553-1495-424a-a9be-317d0c944183" />|Creative Commons Attribution-Share Alike 4.0|
 
 **Vídeo para ver la práctica relacionada con los condensadores:**
+
 [![](https://img.youtube.com/vi/MYl8VByhM8A/0.jpg)](https://www.youtube.com/watch?v=MYl8VByhM8A)
 
 # Práctica con un diodo LED (verde):
