@@ -23,8 +23,7 @@
 # LDR y Potenciómetro:
 | Nombre | Función | Valor con luz ambiental | Valor sin nada de luz| Imagen | Licencia |
 | --------- | --------- | --------- | --------- | --------- | --- |
-| LDR   | Un LDR (Light Dependent Resistor o fotorresistencia) es un componente electrónico cuya resistencia eléctrica cambia en función de la cantidad de luz que incide sobre su superficie. | 830Ω | 3.450Ω |<img width="960" height="640" alt="image" src="https://github.com/user-attachments/assets/82db8fa4-5310-4533-99db-05ce331c59ce" />
-|Creative Commons Attribution-Share Alike 4.0|
+| LDR   | Un LDR (Light Dependent Resistor o fotorresistencia) es un componente electrónico cuya resistencia eléctrica cambia en función de la cantidad de luz que incide sobre su superficie. | 830Ω | 3.450Ω |<img width="960" height="640" alt="image" src="https://github.com/user-attachments/assets/82db8fa4-5310-4533-99db-05ce331c59ce" />|Creative Commons Attribution-Share Alike 4.0|
 
 | Nombre | Función | Valor total | Valor lado izquierdo| Valor lado derecho | Imagen |
 | --------- | --------- | --------- | --------- | --------- | --------- |
@@ -68,7 +67,7 @@
 # Transistores: 
 | Nombre | Función | Tipo | Terminales | Código | Valor de ganancia | Imagen | Licencia |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Transistor | La función principal de un transistor es controlar el flujo de corriente eléctrica en un circuito, permitiendo que una señal pequeña regule otra mayor.| No penetra (NPN) | Emisor Base Conector (EBC) | CBC 548 C | 378 | <img width="960" height="1440" alt="image" src="https://github.com/user-attachments/assets/ab4a79cd-7443-4a19-b8c7-98fcfbcad066" />|Creative Commons Zero, Public Domain Dedication|
+| Transistor | La función principal de un transistor es controlar el flujo de corriente eléctrica en un circuito, permitiendo que una señal pequeña regule otra mayor.| No penetra (NPN) | Emisor Base Conector (EBC) | CBC 548 C | 378 | <img width="960" height="1440" alt="image" src="https://github.com/user-attachments/assets/ab4a79cd-7443-4a19-b8c7-98fcfbcad066"/>|Creative Commons Zero, Public Domain Dedication|
 
 **- Transistores NPN:** Tipo de transistor de unión bipolar (BJT) formado por una capa fina de material semiconductor tipo P entre dos capas de material tipo N. Sirve principalmente para amplificar señales o actuar como interruptor electrónico controlando una corriente mayor entre colector y emisor a partir de una corriente pequeña en la base.
 
